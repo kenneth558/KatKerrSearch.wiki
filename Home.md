@@ -1,6 +1,6 @@
 #### KatKerrSearch
 
-* [Search current content](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true) <-- HERE'S WHAT YOU'RE LOOKING FOR
+* [**Search current content**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true) <-- HERE'S WHAT YOU'RE LOOKING FOR
 * [Submit suggestions](https://github.com/kenneth558/KatKerrSearch/discussions)
 * **Read current content** - only supported as the first stage of searching
 
