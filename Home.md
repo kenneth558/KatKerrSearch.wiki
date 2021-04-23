@@ -12,3 +12,5 @@
 ##### Purpose: Use search terms to discover what Kat Kerr may have already spoken about.  This project was motivated by so many people wanting to ask Kat Kerr questions, but way, way too many of those questions duplicated what she has already spoken about.  I hope to reduce the demand for her to repeat herself in order to let her share never before shared revelation details.
 
 Open the [Search current content](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true) link here or above and perform the standard web page search that you would perform to search for text on any web page.  That type of search could be initiated on a rendered page from a menu or keypress combination.  Try the control-f keypress combination for starters, if you are short on ideas.
+
+My 2 cents: The human race has descended from royalty, so each of us has a destiny commensurate with that.  The farther away from that destiny one strays, the less power and authority they'll have in this physical dimension.
