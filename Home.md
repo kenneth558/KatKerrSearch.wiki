@@ -7,9 +7,9 @@ Purpose: Use search terms to discover what Kat Kerr may have already spoken abou
 
 How to:
 
-    Search current content
-    Submit suggestions
-    Read current content - only supported as the first stage of searching
+Search current content
+Submit suggestions
+Read current content - only supported as the first stage of searching
 
 Other questions you may have:
 
