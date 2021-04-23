@@ -1,4 +1,4 @@
-### KatKerrSearch
+#### KatKerrSearch
 
 * [Search current content](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true) <-- HERE'S WHAT YOU'RE LOOKING FOR
 * [Submit suggestions](https://github.com/kenneth558/KatKerrSearch/discussions)
@@ -8,6 +8,6 @@
 * Can this be made more intuitive or attractive? I'm sure it could, but I'm too busy making things functional to give priority to what I'm not gifted at.  If you're gifted at that, let me know.
 
 
-### SIMPLE text search portal for YouTube transcriptions Of Kat Kerr Presentations
+#### SIMPLE text search portal for YouTube transcriptions Of Kat Kerr Presentations
 
 ##### Purpose: Use search terms to discover what Kat Kerr may have already spoken about.  This project was motivated by so many people wanting to ask Kat Kerr questions, but way, way too many of those questions duplicated what she has already spoken about.  I hope to reduce the demand for her to repeat herself in order to let her share never before shared revelation details.
