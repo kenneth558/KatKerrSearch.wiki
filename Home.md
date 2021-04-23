@@ -1,8 +1,8 @@
 #### KatKerrSearch
 
 * [**Search current content**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true) <-- HERE'S WHAT YOU'RE LOOKING FOR
-* [**Submit suggestions**](https://github.com/kenneth558/KatKerrSearch/discussions)
 * **Read current content** - only supported as the first stage of searching
+* [**Submit suggestions**](https://github.com/kenneth558/KatKerrSearch/discussions)
 
 * [**Who's making this portal?**](https://github.com/kenneth558)
 * **Can this be made more intuitive or attractive?** I'm sure it could, but I'm too busy just making things functional to give priority to what I'm not gifted at.  If you're gifted at that, let me know.
