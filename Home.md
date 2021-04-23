@@ -10,4 +10,4 @@ Purpose: Use search terms to discover what Kat Kerr may have already spoken abou
 * Read current content - only supported as the first stage of searching
 
 * Who's making this portal?
-* Can this be made more intuitive or attractive? I'm sure it could, but I'm too busy making things functional to give priority to what I'm not gifted at
+* Can this be made more intuitive or attractive? I'm sure it could, but I'm too busy making things functional to give priority to what I'm not gifted at.  If you're gifted at that, let me know.
