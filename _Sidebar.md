@@ -1,1 +1,1 @@
-https://github.com/kenneth558/KatKerrSearch/discussions/1
+[Discussions](https://github.com/kenneth558/KatKerrSearch/discussions/1) same as "Discussions" above
