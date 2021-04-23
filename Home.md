@@ -6,7 +6,7 @@
 
 * [**Who's making this portal?**](https://github.com/kenneth558)
 * **Can this be made more intuitive or attractive?** I'm sure it could, but I'm too busy just making things functional to give priority to what I'm not gifted at.  If you're gifted at that, let me know.
-* **How dependable will this endeavor be, as in, how long will it last?**  This is NOT a top priority for me.  [I will accept someone else taking over it.](https://github.com/kenneth558/KatKerrSearch/blob/main/Linux%20commands%20to%20create%20transcription%20files)  In the meantime, I'll try to keep the ElijahStreams transcriptions current and add other's video transcriptions to them periodically.
+* **How dependable will this endeavor be, as in, how long will it last?**  This is NOT a top priority for me.  [I will accept someone else taking over it.](https://github.com/kenneth558/KatKerrSearch/blob/main/Linux%20commands%20to%20create%20transcription%20files)  In the meantime, I'll try to keep the ElijahStreams transcriptions current and add other's video transcriptions to them periodically.  [How to get transcriptions from YouTube videos.](https://github.com/kenneth558/KatKerrSearch/blob/main/How%20to%20get%20youtube%20transcriptions)
 
 
 #### More verbosity:
