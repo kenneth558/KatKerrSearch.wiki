@@ -22,7 +22,7 @@ Here are the two versions lined up better so you can better see what I mean:
 
     https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true
     https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks?raw=true
-The first line is the file always where to search first, the second line contains timestamps, but all those timestamps and linebreaks make multi-word searches far more difficult.
+The first line is the file always where to search first, the second line contains timestamps, but all those timestamps and linebreaks make multi-word searches far more difficult.  Copy and paste the 2nd destination version into the browser address box.
 
 My 2 cents: The human race has descended from royalty, so each of us has a destiny commensurate with that ancestry.  The farther away from that destiny anyone strays, the less power, authority, and fulfillment they'll have in this physical dimension.  Jesus Christ is Lord of All, The Way, The Truth, The Life, The Light of the world, Steward of All Authority, a member of Elohim ("God-kind"), AND OUR REDEEMER!  His Blood cleans us up from our failings so we can team with Him as fellow-heirs to fulfill our destiny of royal splendor and pleasures for evermore...if we desire that (and why wouldn't we?) and receive Him.
 
