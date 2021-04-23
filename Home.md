@@ -1,4 +1,4 @@
-# Welcome to the KatKerrSearch wiki!
+## Welcome to the KatKerrSearch wiki!
 
 SIMPLE text search portal for YouTube transcriptions Of Kat Kerr Presentations
 
