@@ -21,7 +21,7 @@ If you decide to listen to your findings, you'll want to perform the search agai
 
 Here are the two versions lined up better so you can better see what I mean:
 
-    ...................................................................................VVV  REMOVING THIS GETS TIMESTAMPS VVVV
+    ...................................................................................VVV--REMOVING THIS GETS TIMESTAMPS-VVVV
     https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true
     https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks?raw=true
 The first line is the file always where to search first, the second line contains timestamps, but all those timestamps and linebreaks make multi-word searches far more difficult.  Copy and paste the 2nd destination version into the browser address box.
