@@ -20,6 +20,7 @@ Open the [Search current content](https://github.com/kenneth558/KatKerrSearch/bl
 If you decide to listen to your findings, you'll want to perform the search again but in the file that contains the timestamps.  For example,  let's say you found something in a file linked as "https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true".  Notice where you see "%20sans%20timestamps%20and%20linebreaks" in there.  When you see that phrase that file has no timestamps in it.  To pull up the version WITH the timestamps, modify the link destination by simply removing that portion of the link.  
 
 Here are the two versions lined up better so you can better see what I mean:
+
     ...................................................................................**************
     https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true
     https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks?raw=true
