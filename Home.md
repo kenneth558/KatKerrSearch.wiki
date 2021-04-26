@@ -1,7 +1,6 @@
 #### KatKerrSearch
 
-*** 
-HERE'S WHAT YOU'RE LOOKING FOR.  Each link pulls up transcripts of several presentations.
+  Each link pulls up a transcript of several presentations.  More links can be expected in the future
 * [**Search current content**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true)
 * [**Elijah Streams content**](https://raw.githubusercontent.com/kenneth558/KatKerrSearch/main/Kat%20Kerr's%20Heaven%20Talks04212021%20sans%20timestamps%20and%20linebreaks)
 * [**Additional content file**](https://raw.githubusercontent.com/kenneth558/KatKerrSearch/main/Kat%20Kerr's%20Heaven%20Talks04232021%20sans%20timestamps%20and%20linebreaks)
@@ -31,16 +30,7 @@ Here are the two versions lined up better so you can better see what I mean:
 The first line is the file always where to search first, the second line contains timestamps, but all those timestamps and linebreaks make multi-word searches far more difficult.  Copy and paste the 2nd destination version into the browser address box.
 
 When Kat makes a presentation more recent than any I've already included, you may notify me of it by submitting a notice via one of two ways.  Which one will ends up being better than the other remains to be seen.  The two ways are [Issues](https://github.com/kenneth558/KatKerrSearch/issues) and [Discussions](https://github.com/kenneth558/KatKerrSearch/discussions).  For older videos, you'll save sending me on a wild goose chase by doing a little due diligence before notifying me - I'll ask that you make certain the video got transcribed by YouTube AND that you have checked at least three spoken phrases from the video for their appearance in already collected content.  Thank you!
-
-
-
-
-
-
-
-
-
-
+***
 My 2 cents: The human race has descended from royalty, so each of us has a destiny commensurate with that ancestry.  The farther away from that destiny anyone strays, the less power, authority, and fulfillment they'll have in this physical dimension.  Jesus Christ is Lord of All, The Way, The Truth, The Life, The Light of the world, Steward of All Authority, a member of Elohim ("God-kind"), AND OUR REDEEMER!  His Blood cleans us up from our failings so we can team with Him as fellow-heirs to fulfill our destiny of royal splendor and pleasures for evermore...if we desire that (and why wouldn't we?) and receive Him.
 
 Within my GitHub area, you will find some development projects I have initiated and worked on.  They include electronics circuitry and software development.  The one I am most endeared to is a device with which to observe a plant's reaction to human beings as the royalty that we are.  I invite you to look at [that repository](https://github.com/kenneth558/plant_resistance_primary_perception) and [IKEA's secondary school's demonstration](https://www.youtube.com/watch?v=Yx6UgfQreYY) on YouTube.  The device I am developing is technologically based on the work of Grover Cleveland Backster Jr. (who never gave glory to Jesus Christ and thus died without seeing the success befitting his findings and doesn't get linked here).  The vision for this device comes from the 1985 NDE of [Howard Storm](https://youtu.be/_3LhdOPPv_M?t=63) while he was a professor of Art and head of the department of art at Northern Kentucky University.  My continued motivation for development is based on [Jesus' words after He withered the fig tree](https://www.kingjamesbibleonline.org/Matthew-21-21/) and on Kat Kerr's admonition to embrace God's ideas for entering the upcoming season of Kingdom Has Come (my title, not hers).
