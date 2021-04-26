@@ -1,8 +1,8 @@
 #### KatKerrSearch
 
-* [**Search current content**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true) <-- HERE'S WHAT YOU'RE LOOKING FOR
-* [**Elijah Streams content**](https://raw.githubusercontent.com/kenneth558/KatKerrSearch/main/Kat%20Kerr's%20Heaven%20Talks04212021%20sans%20timestamps%20and%20linebreaks)
-* [**Additional content file**](https://raw.githubusercontent.com/kenneth558/KatKerrSearch/main/Kat%20Kerr's%20Heaven%20Talks04232021%20sans%20timestamps%20and%20linebreaks)
+* [**Search current content**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true) <--; HERE'S WHAT YOU'RE LOOKING FOR
+* [**Elijah Streams content**](https://raw.githubusercontent.com/kenneth558/KatKerrSearch/main/Kat%20Kerr's%20Heaven%20Talks04212021%20sans%20timestamps%20and%20linebreaks) <--|
+* [**Additional content file**](https://raw.githubusercontent.com/kenneth558/KatKerrSearch/main/Kat%20Kerr's%20Heaven%20Talks04232021%20sans%20timestamps%20and%20linebreaks) <--|
 * **Read current content** - only supported as the first stage of searching
 * [**Submit suggestions**](https://github.com/kenneth558/KatKerrSearch/discussions)
 
