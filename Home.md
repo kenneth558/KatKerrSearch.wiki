@@ -1,4 +1,5 @@
 #### KatKerrSearch
+This site is not associated with Kat nor explicitly approved by her
 
   Each link pulls up a transcript of several presentations.  More links can be expected in the future so a single file won't violate size limits.
 * [**Elijah Streams content**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20ElijahStreams%20sans%20timestamps%20and%20linebreaks?raw=true)
