@@ -1,16 +1,13 @@
 ### KatKerrSearch
-##### HERE'S WHERE TO DO YOUR DUE DILIGENCE BEFORE ASKING KAT A HEAVEN QUESTION TO SEE IF SHE HAS ALREADY ADDRESSED THAT TOPIC. This repository is initiated and built by a supporter of both Kat Kerr and Elijah Streams but not affiliated with nor explicitly approved by either.
-
+##### HERE'S WHERE TO DO YOUR DUE DILIGENCE BEFORE ASKING KAT A HEAVEN QUESTION TO SEE IF SHE HAS ALREADY ADDRESSED THAT TOPIC.
   Each link pulls up a transcript of several presentations.  More links can be expected in the future so a single file won't violate size limits.
 * [**Elijah Streams content**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20ElijahStreams%20sans%20timestamps%20and%20linebreaks?raw=true)
 * [**Assorted content 1**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true)
 * [**Assorted content 2**](https://raw.githubusercontent.com/kenneth558/KatKerrSearch/main/Kat%20Kerr's%20Heaven%20Talks04232021%20sans%20timestamps%20and%20linebreaks)
-
 ***
 * **Read current content** - only supported as the first stage of searching
 * [**Submit suggestions**](https://github.com/kenneth558/KatKerrSearch/discussions)
-
-* [**Who's making this portal?**](https://github.com/kenneth558)
+* [**Who's making this portal?**](https://github.com/kenneth558)  This repository is initiated and built by a supporter of both Kat Kerr and Elijah Streams but not affiliated with nor explicitly approved by either.
 * **Can this be made more intuitive or attractive?** I'm sure it could, but I'm too busy just making things functional to give priority to what I'm not gifted at.  If you're gifted at that, let me know.
 * **How dependable will this endeavor be, as in, how long will it last?**  This is NOT a top priority for me.  [I will accept someone else taking over it.](https://github.com/kenneth558/KatKerrSearch/blob/main/Linux%20commands%20to%20create%20transcription%20files)  In the meantime, I'll try to keep the ElijahStreams transcriptions current and add other's video transcriptions to them periodically.  [How to get transcriptions from YouTube videos.](https://github.com/kenneth558/KatKerrSearch/blob/main/How%20to%20get%20youtube%20transcriptions)
 
