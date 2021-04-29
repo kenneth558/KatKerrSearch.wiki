@@ -1,5 +1,5 @@
 #### KatKerrSearch
-This repository is initiated and built by a supporter of both Kat Kerr and Elijah Streams but not affiliated with nor explicitly approved by either.
+HERE'S WHERE TO DO YOUR DUE DILIGENCE BEFORE ASKING KAT A HEAVEN QUESTION TO SEE IF SHE HAS ALREADY ADDRESSED THAT TOPIC. This repository is initiated and built by a supporter of both Kat Kerr and Elijah Streams but not affiliated with nor explicitly approved by either.
 
   Each link pulls up a transcript of several presentations.  More links can be expected in the future so a single file won't violate size limits.
 * [**Elijah Streams content**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20ElijahStreams%20sans%20timestamps%20and%20linebreaks?raw=true)
