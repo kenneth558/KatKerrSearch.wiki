@@ -6,7 +6,7 @@
 * [**Assorted content 2**](https://raw.githubusercontent.com/kenneth558/KatKerrSearch/main/Kat%20Kerr's%20Heaven%20Talks04232021%20sans%20timestamps%20and%20linebreaks)
 ***
 * **Read current content** - only supported as the first stage of searching
-* **Quick search technique:** Browser might retain search terms throughout all pages rendered from a single url domain, so you would enter the search on this page, then click on each link above, search it from the **_browser search that has remained open_**, back out of just that page.  Repeat until all 3 links are searched.
+* **Quick search technique:** Browser might retain search terms throughout all pages rendered from a single url domain, so you would enter the search on this page, then click on each link above, search it from the **_browser search that has remained open_**, back out of just that page.  Repeat until you finish searching all content links.
 * [**Submit suggestions**](https://github.com/kenneth558/KatKerrSearch/discussions)
 * [**Who's making this portal?**](https://github.com/kenneth558)  This repository is initiated and built by a supporter of both Kat Kerr and Elijah Streams but not affiliated with nor explicitly approved by either.  In fact, neither may even know about this web page tool, since neither has yet indicated in any way that they are aware of it.  If you are so inclined, **let people who post questions for Kat know that they can use this search tool**.
 * **Can this be made more intuitive or attractive?** I'm sure it could, but I'm too busy just making things functional to give priority to what I'm not gifted at.  If you're gifted at that, let me know, but do understand GitHub's limitations.
