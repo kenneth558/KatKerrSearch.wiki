@@ -1,17 +1,18 @@
+<p align="center">(Each file link below contains many transcripts, and still multiple files are needed like this due to the sheer volume of transcripts)</p>
+
+[**Assorted content 1**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true)
+
+[**Assorted content 2**](https://raw.githubusercontent.com/kenneth558/KatKerrSearch/main/Kat%20Kerr's%20Heaven%20Talks04232021%20sans%20timestamps%20and%20linebreaks)
+
+[**Elijah Streams content Feb. 23, 2019 to Nov. 2021**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20ElijahStreams%20Feb2018-Nov2021%20sans%20timestamps%20and%20linebreaks?raw=true), this collection of YouTube transcripts includes ElijahStreams **Dec 1, 2021 EPISODE 53** interview
+
+[**Elijah Streams content Dec. 2021 to Aug. 2022**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20ElijahStreams%20Dec2021-Nov2022%20sans%20timestamps%20and%20linebreaks?raw=true), this collection of YouTube transcripts includes ElijahStreams **Aug 10,2022 EPISODE 89** interview
+
+[**Elijah Streams content Aug. 2022 to present**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20ElijahStreams%20Aug2022-Aug2023%20sans%20timestamps%20and%20linebreaks?raw=true), this collection of YouTube transcripts does include the most recently transcribed ElijahStreams **Feb 1, 2023 EPISODE 114** interview but many others since Aug. 2022 aren't included yet.  I'm working on that as time and motivation permits
 ### KatKerrSearch
 ##### HERE'S WHERE TO DO YOUR DUE DILIGENCE BEFORE ASKING KAT A HEAVEN QUESTION TO SEE IF SHE HAS ALREADY ADDRESSED THAT TOPIC.
-  Each link pulls up a transcript of several presentations.  More links can be expected in the future in order to prevent the files from violating size limits.
-* [**Assorted content 1**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20sans%20timestamps%20and%20linebreaks?raw=true), accumulated transcripts' sheer volume requires several files
-* [**Assorted content 2**](https://raw.githubusercontent.com/kenneth558/KatKerrSearch/main/Kat%20Kerr's%20Heaven%20Talks04232021%20sans%20timestamps%20and%20linebreaks)
-* [**Elijah Streams content Feb. 23, 2019 to Nov. 2021**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20ElijahStreams%20Feb2018-Nov2021%20sans%20timestamps%20and%20linebreaks?raw=true), this collection of YouTube transcripts includes ElijahStreams **Dec 1, 2021 EPISODE 53** interview
-* [**Elijah Streams content Dec. 2021 to present**](https://github.com/kenneth558/KatKerrSearch/blob/main/Kat%20Kerr's%20Heaven%20Talks%20ElijahStreams%20Dec2021-Nov2022%20sans%20timestamps%20and%20linebreaks?raw=true), this collection of YouTube transcripts does include the most recently transcribed ElijahStreams **August 10, 2022 EPISODE 89** interview
-***
-[Host Initiative transcripts](https://docs.google.com/document/d/e/2PACX-1vQii1R_3NJuTjpVOTx-KNWQtguNnylhlLfdEDSk57pu1MVAwPapB9mPMLtbfMqwUTqRecbl0r3oK8cg/pub).  
-see also [WEDNESDAYS WITH KAT AND STEVE - Episode 64 of Feb 16, 2022](https://youtu.be/8ibDFrNh8rg) for a SUBSTANTIAL teaching that is relevent.
-
-[Daily prayers transcripts coming soon](https://docs.google.com/document/d/e/2PACX-1vQii1R_3NJuTjpVOTx-KNWQtguNnylhlLfdEDSk57pu1MVAwPapB9mPMLtbfMqwUTqRecbl0r3oK8cg/pub)
-***
-* **Speediest search technique I know of:** Since your browser search feature might retain search terms for the transcript pages rendered in the same url domain as this page, you would enter the browser search feature and phrase of interest into it while this page is still showing, then click on each link above, search it from the **_browser search feature that you've kept open_**, keep search open and back out of just that page.  The main point is to keep your browser search feature open as you go from here, to content link, to "back" here, and on to the next content link.  Repeat until you finish searching all the content links as many times as you desire.  Firefox browser allows this technique nicely.
+  Each link listed above pulls up a transcript of several presentations.  More links can be expected in the future in order to prevent the files from violating size limits.
+* **Speediest search technique I know of:** [Since your browser search feature might retain search terms for the transcript pages rendered in the same url domain as this page, you would:] open the browser search feature and phrase of interest into it while this page is still showing, then click on each link above, search it from the **_browser search feature that you've kept open_**, keep search open and back out of just that page.  The main point is to keep your browser search feature open as you go from here, to content link, to "back" here, and on to the next content link.  Repeat until you finish searching all the content links as many times as you desire.  Firefox browser allows this technique nicely.
 * **Read current content** - only supported as the first stage of searching each content link.
 * **Locate the target YouTube video:** If your search is successful, the cursor will be located on the phrase within a video transcript.  **The YouTube url of that video is the last one prior to that cursor location.**  Grab and go to that url and search that transcript you'll find there.  If for some reason you can't pull it up, that transcript has been saved in a file named similar to the one in which you performed the search successfully, without the "sans timestamps and linebreaks" in the name.  If you know a certain phrase (multiple words) is located in the video but you're having difficulty finding it in the raw transcript, remember this: raw transcripts often separate words by more than one space or it could be spread across multiple lines.
 * [**Submit suggestions**](https://github.com/kenneth558/KatKerrSearch/discussions)
@@ -19,7 +20,12 @@ see also [WEDNESDAYS WITH KAT AND STEVE - Episode 64 of Feb 16, 2022](https://yo
 * **What is the motivation for making this portal?** Kat's revelations are too valuable for mankind and time is too  limited to ask her to repeat previous ones when we need to hear new ones.  Thanks for making a difference.
 * **Can this be made more intuitive or attractive?** I'm sure it could, but I'm too busy just making things functional to give priority to what I'm not gifted at.  If you're gifted at that, let me know, but do understand GitHub's limitation in that no database is directly available for wild card, AND, and OR searching.
 * **How dependable will this endeavor be, as in, how long will it last?**  This is NOT a top priority for me.  [I will accept someone else taking over it.](https://github.com/kenneth558/KatKerrSearch/blob/main/Linux%20commands%20to%20create%20transcription%20files)  In the meantime, I'll try to keep the ElijahStreams transcriptions current and add other's video transcriptions to them periodically.  [How to get transcriptions from YouTube videos.](https://github.com/kenneth558/KatKerrSearch/blob/main/How%20to%20get%20youtube%20transcriptions)
+***
+[Host Initiative transcripts](https://docs.google.com/document/d/e/2PACX-1vQii1R_3NJuTjpVOTx-KNWQtguNnylhlLfdEDSk57pu1MVAwPapB9mPMLtbfMqwUTqRecbl0r3oK8cg/pub).  
+see also [WEDNESDAYS WITH KAT AND STEVE - Episode 64 of Feb 16, 2022](https://youtu.be/8ibDFrNh8rg) for a SUBSTANTIAL teaching that is relevent.
 
+[Daily prayers transcripts coming soon](https://docs.google.com/document/d/e/2PACX-1vQii1R_3NJuTjpVOTx-KNWQtguNnylhlLfdEDSk57pu1MVAwPapB9mPMLtbfMqwUTqRecbl0r3oK8cg/pub)
+***
 
 #### More verbosity:
 ##### This is a SIMPLE text search portal for YouTube transcriptions of Kat Kerr presentations
